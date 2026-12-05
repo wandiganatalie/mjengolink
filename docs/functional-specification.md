@@ -42,16 +42,16 @@ The platform should make project information accessible without requiring the cl
 1.4 Objectives
 
 The software shall aim to:
-	1. Provide timely visibility into construction progress.
-	2. Centralise material orders, deliveries, usage, invoices and payments.
-	3. Maintain a documented record of quality inspections, defects and corrective actions.
-	4. Facilitate communication between clients, contractors and subcontractors.
-	5. Track labour requirements, attendance, payments and outstanding obligations.
-	6. Monitor the Bill of Quantities (BOQ), budget, commitments and actual expenditure.
-	7. Store construction photographs, drawings, reports and other project documents.
-	8. Create an auditable history of decisions, approvals and changes.
-	9. Generate reports that support project oversight and informed decision-making.
-	10. Reduce avoidable communication gaps, recordkeeping errors and financial surprises.
+1. Provide timely visibility into construction progress.
+2. Centralise material orders, deliveries, usage, invoices and payments.
+3. Maintain a documented record of quality inspections, defects and corrective actions.
+4. Facilitate communication between clients, contractors and subcontractors.
+5. Track labour requirements, attendance, payments and outstanding obligations.
+6. Monitor the Bill of Quantities (BOQ), budget, commitments and actual expenditure.
+7. Store construction photographs, drawings, reports and other project documents.
+8. Create an auditable history of decisions, approvals and changes.
+9. Generate reports that support project oversight and informed decision-making.
+10. Reduce avoidable communication gaps, recordkeeping errors and financial surprises.
 
 2. Scope of the Software
 
