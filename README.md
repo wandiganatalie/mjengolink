@@ -48,44 +48,70 @@ The platform is intended to support the different stakeholders involved in const
 
 The following are the initial functional areas being explored:
 
+## Proposed Platform Features
+
+The following are the main functional areas being explored for MjengoLink:
+
 ### 1. Project Progress Monitoring
-- Activity and work progress tracking.
-- Progress photographs and updates.
-- Project milestones and completion status.
-- Daily and periodic site reports.
+- Project phases, work packages and activity tracking.
+- Planned versus actual progress.
+- Progress photographs and site updates.
+- Project milestones and daily site reports.
 
-### 2. Materials Management
-- Material requisitions and orders.
-- Delivery tracking and received quantities.
-- Goods received records.
-- Supplier information.
-- Material costs, invoices and payment tracking.
+### 2. Materials and Procurement Management
+- Material requisitions and purchase orders.
+- Supplier information and delivery tracking.
+- Quantities ordered, delivered, accepted and rejected.
+- Stock records and material usage.
+- Supplier invoices, payments and outstanding balances.
 
-### 3. Quality Management
-- Quality inspections and checklists.
-- Site observations and non-conformance records.
-- Before-and-after photographs.
-- Corrective action tracking.
+### 3. Quality Assurance and Quality Control
+- Quality inspection requests and checklists.
+- Before, during and after-work photographs.
+- Site observations, defects and non-conformance records.
+- Corrective action tracking and verification.
 - Inspection and approval records.
 
-### 4. Project Documentation
+### 4. Labour and Workforce Management
+- Workforce and subcontractor records.
+- Labour attendance and work records.
+- Labour estimates, approved claims and payment tracking.
+- Outstanding labour obligations and cost summaries.
+
+### 5. BOQ, Budget and Cost Management
+- Bill of Quantities (BOQ) records.
+- Project budgets and cost categories.
+- Purchase commitments and incurred costs.
+- Invoices, payments and outstanding balances.
+- Approved variations and cost reporting.
+
+### 6. Project Documentation
 - Centralised project records.
-- Drawings and technical documents.
+- Drawings, specifications and technical documents.
 - Site instructions and requests for information.
-- Meeting minutes and reports.
-- Document history and accessibility.
+- Meeting minutes, reports and document history.
+- Document versions and approval status.
 
-### 5. Stakeholder Collaboration
-- Project-specific user access.
-- Communication and notifications.
+### 7. Stakeholder Collaboration
+- Project-specific user access and permissions.
+- Project discussions and communication.
 - Task assignments and responsibility tracking.
-- Activity updates and approval workflows.
+- Notifications, requests and approval workflows.
 
-### 6. Safety Management
+### 8. Health, Safety and Environmental Management
 - Safety observations and incident reporting.
-- Site safety inspections.
-- Risk assessment records.
-- Corrective and preventive actions.
+- Site safety inspections and risk assessments.
+- Toolbox talks and permit-to-work records.
+- Corrective and preventive action tracking.
+
+### 9. Reports and Analytics
+- Project progress and performance reports.
+- Materials, labour and cost summaries.
+- Quality and safety reports.
+- Outstanding approvals and overdue actions.
+- Downloadable project reports.
+
+The features will be introduced progressively. Some advanced capabilities will be reserved for later development phases..
 
 ## Development Approach
 
