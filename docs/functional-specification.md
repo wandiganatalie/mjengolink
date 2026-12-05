@@ -58,27 +58,27 @@ The software shall aim to:
 2.1 In-Scope Features (Full Product Scope)
 
 The full MjengoLink product roadmap is expected to include the following capabilities. Their release timing will be staged across the MVP and subsequent development phases:
-	• Project creation and configuration.
-	• User registration, invitations and role-based permissions.
-	• Construction progress tracking.
-	• Materials and procurement management.
-	• Quality assurance and quality control (QA/QC).
-	• Project communication and issue tracking.
-	• labour and workforce management.
-	• BOQ, budget and expenditure tracking.
-	• Payments and financial obligations.
-	• Document and photograph management.
-	• Health, safety and environmental management (with expanded functionality introduced progressively).
-	• Notifications, approvals and reminders.
-	• Dashboards and reporting.
-	• Audit trails and activity history.
+- Project creation and configuration.
+- User registration, invitations and role-based permissions.
+- Construction progress tracking.
+- Materials and procurement management.
+- Quality assurance and quality control (QA/QC).
+- Project communication and issue tracking.
+- labour and workforce management.
+- BOQ, budget and expenditure tracking.
+- Payments and financial obligations.
+- Document and photograph management.
+- Health, safety and environmental management (with expanded functionality introduced progressively).
+- Notifications, approvals and reminders.
+- Dashboards and reporting.
+- Audit trails and activity history.
 
 2.2 Out-of-Scope Features for the Initial Release
 
 The following features may be considered for later releases:
-	• Automated structural design and engineering calculations.
-	• Full accounting and tax-filing functionality.
-	• Automated bank payments and payroll disbursements.
+- Automated structural design and engineering calculations.
+- Full accounting and tax-filing functionality.
+- Automated bank payments and payroll disbursements.
 	• Building Information Modelling (BIM) integration.
 	• AI-based construction defect detection.
 	• Automated quantity take-offs from architectural drawings.
