@@ -19,8 +19,11 @@ This Functional Specifications Document defines the proposed functionality, user
 The document will serve as an initial guide for translating the concept into a working digital product. It is intended for use by the product owner, software developers, UI/UX designers, construction professionals and other stakeholders involved in developing the application.
 
 1.2 Project Background
+
 Construction projects involve several stakeholders, including clients, project managers, architects, engineers, contractors, subcontractors, suppliers and site supervisors.
+
 Project information is often distributed across phone calls, messaging applications, spreadsheets, paper records and physical site inspections. This fragmentation can result in:
+
 	• Limited visibility into actual construction progress.
 	• Difficulty tracking materials ordered, delivered, used and paid for.
 	• Delayed identification and resolution of quality issues.
@@ -28,12 +31,19 @@ Project information is often distributed across phone calls, messaging applicati
 	• Difficulty reconciling project budgets with actual expenditure.
 	• Unclear records of labour attendance, wages and outstanding payments.
 	• Disputes arising from missing records, unclear instructions or undocumented changes.
+
 The proposed software will centralise project information and provide authorised users with a common platform for monitoring project execution, communicating about site activities and maintaining verifiable project records.
+
 1.3 Project Vision
+
 To develop a construction project monitoring platform that enables clients and construction professionals to monitor project progress, quality, resources and financial performance through one centralised system.
+
 The platform should make project information accessible without requiring the client to make repeated phone calls or physically visit the site to obtain routine updates.
+
 1.4 Objectives
+
 The software shall aim to:
+
 	1. Provide timely visibility into construction progress.
 	2. Centralise material orders, deliveries, usage, invoices and payments.
 	3. Maintain a documented record of quality inspections, defects and corrective actions.
