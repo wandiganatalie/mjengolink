@@ -13,8 +13,11 @@ Prepared for: Product concept development
 1. Introduction
 
 1.1 Purpose of the Document
+
 This Functional Specifications Document defines the proposed functionality, user roles, workflows, data requirements and technical expectations for a construction project monitoring and management software application.
+
 The document will serve as an initial guide for translating the concept into a working digital product. It is intended for use by the product owner, software developers, UI/UX designers, construction professionals and other stakeholders involved in developing the application.
+
 1.2 Project Background
 Construction projects involve several stakeholders, including clients, project managers, architects, engineers, contractors, subcontractors, suppliers and site supervisors.
 Project information is often distributed across phone calls, messaging applications, spreadsheets, paper records and physical site inspections. This fragmentation can result in:
