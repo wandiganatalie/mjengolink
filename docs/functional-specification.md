@@ -23,13 +23,13 @@ The document will serve as an initial guide for translating the concept into a w
 Construction projects involve several stakeholders, including clients, project managers, architects, engineers, contractors, subcontractors, suppliers and site supervisors.
 
 Project information is often distributed across phone calls, messaging applications, spreadsheets, paper records and physical site inspections. This fragmentation can result in:
-	• Limited visibility into actual construction progress.
-	• Difficulty tracking materials ordered, delivered, used and paid for.
-	• Delayed identification and resolution of quality issues.
-	• Poor coordination between subcontractors.
-	• Difficulty reconciling project budgets with actual expenditure.
-	• Unclear records of labour attendance, wages and outstanding payments.
-	• Disputes arising from missing records, unclear instructions or undocumented changes.
+• Limited visibility into actual construction progress.
+• Difficulty tracking materials ordered, delivered, used and paid for.
+• Delayed identification and resolution of quality issues.
+• Poor coordination between subcontractors.
+• Difficulty reconciling project budgets with actual expenditure.
+• Unclear records of labour attendance, wages and outstanding payments.
+• Disputes arising from missing records, unclear instructions or undocumented changes.
 
 The proposed software will centralise project information and provide authorised users with a common platform for monitoring project execution, communicating about site activities and maintaining verifiable project records.
 
