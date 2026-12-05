@@ -1,11 +1,17 @@
 MJENGOLINK – FUNCTIONAL SPECIFICATION DOCUMENT (FSD)
+
 Construction Project Monitoring and Management Software
+
 Document Version: 1.1 — Revised Initial Concept Draft
+
 Project Name: MjengoLink
+
 Document Status: Draft for discussion and development planning
+
 Prepared for: Product concept development
 
 1. Introduction
+
 1.1 Purpose of the Document
 This Functional Specifications Document defines the proposed functionality, user roles, workflows, data requirements and technical expectations for a construction project monitoring and management software application.
 The document will serve as an initial guide for translating the concept into a working digital product. It is intended for use by the product owner, software developers, UI/UX designers, construction professionals and other stakeholders involved in developing the application.
